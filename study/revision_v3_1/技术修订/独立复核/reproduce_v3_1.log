@@ -1,0 +1,311 @@
+============================================================================
+Modern Signal Processing V3.1 Reproducibility Orchestrator (UTF-8)
+Start (UTC) : 2026-12-28T03:23:49.557931+00:00
+Command     : C:\Users\whp\AppData\Local\uv\cache\builds-v0\.tmpRv73C4\Scripts\python.exe python_repro/reproduce_v3_1.py --mode full-all --out-dir C:\Users\whp\AppData\Local\Temp\msp_audit_3li_s26j --matlab-exe D:/matlab/bin/matlab.exe
+Python      : 3.13.18 (main, Nov 24 2026, 17:01:48) [MSC v.1944 64 bit (AMD64)]
+Mode        : full-all
+Out Dir     : C:\Users\whp\AppData\Local\Temp\msp_audit_3li_s26j
+Python Ref  : D:\study\现代信号处理\study\data
+MATLAB Ref  : D:\study\现代信号处理\study\revision_v3_1\正式提交\MATLAB_仿真程序\results
+Compare     : True
+============================================================================
+[RUN experiments.py] C:\Users\whp\AppData\Local\uv\cache\builds-v0\.tmpRv73C4\Scripts\python.exe D:\study\现代信号处理\study\experiments.py --out C:\Users\whp\AppData\Local\Temp\msp_audit_3li_s26j\data --trials 500
+DDC relative RMS 0.0006527918083613611 shift [-11.99999875 -11.99999999 -11.99999981 -11.99999981]
+training [[-11.63  -0.08  -1.42  -1.76  -2.12  -0.15]
+ [-10.53   5.59   6.06   5.37   5.23   6.62]
+ [-10.12   6.99   9.01   8.28   8.31   8.99]
+ [ -9.91   7.48  10.04   9.58   9.72   9.85]
+ [ -9.82   7.64  10.59  10.37  10.58  10.25]
+ [ -9.78   7.71  10.85  10.79  11.02  10.43]]
+varied rate [0.204 0.778 0.82  0.944 0.942]
+thresholds [[0.00127858 0.00123582 0.05869122 0.08581505]
+ [0.00077529 0.00130892 0.04093875 0.0950433 ]] accuracy [[[50.3 55.9 54.5 70.4]
+  [53.7 61.  52.6 77.9]]
+
+ [[50.6 57.  86.1 88.7]
+  [53.8 62.1 97.  96.6]]
+
+ [[49.8 57.7 97.  96. ]
+  [53.6 61.2 99.6 99.9]]] weak drone [array([[ 86.39455782,  82.31292517,  99.31972789,  72.78911565],
+       [ 88.43537415,  72.78911565, 100.        ,  71.42857143]]), array([[85.03401361, 83.67346939, 90.47619048, 86.39455782],
+       [84.3537415 , 75.51020408, 98.63945578, 94.55782313]]), array([[ 85.71428571,  82.99319728,  82.31292517,  91.15646259],
+       [ 85.71428571,  74.82993197,  97.95918367, 100.        ]])]
+pair success [[[  0.    0.8   2.8   7.8  30.4  30.2]
+  [  0.   21.4   7.6  13.   77.6  77.4]
+  [  0.   47.   10.2  14.2  97.2  97.2]]
+
+ [[  0.    1.4  13.6  23.4  58.4  58.2]
+  [  0.   35.   32.2  45.8  95.6  95.6]
+  [  0.   53.2  51.2  60.8 100.  100. ]]
+
+ [[  0.    2.4  34.4  47.   76.8  77. ]
+  [  0.   40.6  73.2  83.2  99.4  99.4]
+  [  0.   54.2  89.6  93.4 100.  100. ]]
+
+ [[  0.    3.6  57.   67.4  90.   89.6]
+  [  0.   41.   92.   97.6 100.  100. ]
+  [  0.   54.4  97.8  98.8 100.  100. ]]
+
+ [[  0.    4.   70.8  78.4  95.   95. ]
+  [  0.   40.8  96.6  98.6 100.  100. ]
+  [  0.   55.6  99.8 100.  100.  100. ]]
+
+ [[  0.    4.2  78.6  85.8  96.2  96.2]
+  [  0.   40.2  98.2  99.6 100.  100. ]
+  [  0.   55.   99.8 100.  100.  100. ]]
+
+ [[  0.    4.6  80.8  88.   96.6  96.6]
+  [  0.   40.2  98.6 100.  100.  100. ]
+  [  0.   55.   99.8 100.  100.  100. ]]]
+enhance [[-24.85  -0.23]
+ [-24.85   2.57]
+ [-24.84   5.19]
+ [-24.84   7.52]
+ [-24.84   9.42]
+ [-24.84  10.82]
+ [-24.84  11.73]]
+[RUN stats.py] C:\Users\whp\AppData\Local\uv\cache\builds-v0\.tmpRv73C4\Scripts\python.exe D:\study\现代信号处理\study\stats.py --data C:\Users\whp\AppData\Local\Temp\msp_audit_3li_s26j\data
+Input arrays checked. CSVs written to C:\Users\whp\AppData\Local\Temp\msp_audit_3li_s26j\data
+[RUN controls_v3_1.py] C:\Users\whp\AppData\Local\uv\cache\builds-v0\.tmpRv73C4\Scripts\python.exe D:\study\现代信号处理\study\revision_v3_1\python_repro\controls_v3_1.py --data C:\Users\whp\AppData\Local\Temp\msp_audit_3li_s26j\data
+[RUN confirm.py] C:\Users\whp\AppData\Local\uv\cache\builds-v0\.tmpRv73C4\Scripts\python.exe D:\study\现代信号处理\study\confirm.py --data C:\Users\whp\AppData\Local\Temp\msp_audit_3li_s26j\data
+[RUN export_mat_bundle_v3_1.py] C:\Users\whp\AppData\Local\uv\cache\builds-v0\.tmpRv73C4\Scripts\python.exe D:\study\现代信号处理\study\revision_v3_1\python_repro\export_mat_bundle_v3_1.py --data-dir C:\Users\whp\AppData\Local\Temp\msp_audit_3li_s26j\data --out-dir C:\Users\whp\AppData\Local\Temp\msp_audit_3li_s26j\data
+Exported 3 MATLAB bridge files to C:\Users\whp\AppData\Local\Temp\msp_audit_3li_s26j\data:
+  - short_window.mat (1,000,438 bytes)
+  - course_eval_samples.mat (4,987,119 bytes)
+  - plot_data_bundle.mat (5,097,447 bytes)
+  plot_data_bundle.mat/ddc_rel_err = 0.000652791808 (finite=True)
+
+[MATLAB] Resolved executable: D:\matlab\bin\matlab.exe
+[MATLAB] Staged 3 freshly generated bridge .mat files into C:\Users\whp\AppData\Local\Temp\msp_audit_3li_s26j\matlab_in
+[MATLAB] Invoking isolated v3 MATLAB test/experiment/plot functions directly (guaranteed zero reads from pre-archived input_data/).
+[RUN MATLAB-v3] D:\matlab\bin\matlab.exe -batch addpath(genpath('D:\study\现代信号处理\study\revision_v3_1\正式提交\MATLAB_仿真程序'), '-begin'); if exist('TestCourseAlgorithms', 'file'), res = runtests('TestCourseAlgorithms'); assert(all([res.Passed]), 'TestCourseAlgorithms failed'); end; verify_short_window_v3('C:\Users\whp\AppData\Local\Temp\msp_audit_3li_s26j\matlab_in\short_window.mat', 'C:\Users\whp\AppData\Local\Temp\msp_audit_3li_s26j\data'); exp_ch4_adaptive_mwf_compare_v3('C:\Users\whp\AppData\Local\Temp\msp_audit_3li_s26j\data'); exp_ch3_full_spectrum_compare_v3('C:\Users\whp\AppData\Local\Temp\msp_audit_3li_s26j\matlab_in', 'C:\Users\whp\AppData\Local\Temp\msp_audit_3li_s26j\data'); exp_ch3_aic_mdl_order_v3('C:\Users\whp\AppData\Local\Temp\msp_audit_3li_s26j\matlab_in', 'C:\Users\whp\AppData\Local\Temp\msp_audit_3li_s26j\data'); exp_esprit_diagnostics_v3('C:\Users\whp\AppData\Local\Temp\msp_audit_3li_s26j\matlab_in', 'C:\Users\whp\AppData\Local\Temp\msp_audit_3li_s26j\data'); plot_all_matlab_figs_v3('C:\Users\whp\AppData\Local\Temp\msp_audit_3li_s26j\matlab_in', 'C:\Users\whp\AppData\Local\Temp\msp_audit_3li_s26j\data', 'C:\Users\whp\AppData\Local\Temp\msp_audit_3li_s26j\figures');
+正在运行 TestCourseAlgorithms
+.........
+已完成 TestCourseAlgorithms
+__________
+
+SNR  6 dB | resolved 385/500 | within 2 Hz 157/500 | max_diff = 1.136868e-12 Hz | mean_diff = 2.313527e-14 Hz | med_diff = 0.000000e+00 Hz
+SNR 15 dB | resolved 481/500 | within 2 Hz 360/500 | max_diff = 3.637979e-12 Hz | mean_diff = 2.299316e-14 Hz | med_diff = 0.000000e+00 Hz
+[MWF等价核验] D=1..8 讲义算法4.3与Krylov实现最大权向量差=4.476e-11, 最大残差差=1.256e-11
+
+=== 第4章全方法 500 帧独立测试汇总 (v3, SNR=15 dB, CSR=25 dB, N_train=1024, N_test=128) ===
+输入平均 SINR = -24.82 dB
+滤波方法                       | 输出SINR(dB) | 增益(dB)  | 相干保幅(-100, 40, 180, 191 Hz)
+--------------------------------------------------------------------------------------------
+定步长 LMS (算法4.1)            |  -2.88 ± 0.20 |  21.94    | 0.9964, 0.9979, 0.9992, 0.9984
+归一化 NLMS (4.4.5节)          |   3.15 ± 0.34 |  27.97    | 0.9976, 1.0036, 0.9983, 0.9976
+变步长 VSS-LMS (4.4.5节)       |  -1.52 ± 0.22 |  23.30    | 0.9962, 0.9999, 0.9985, 0.9985
+泄漏 LMS (4.4.5节)            |  -2.89 ± 0.20 |  21.93    | 0.9964, 0.9979, 0.9992, 0.9984
+单通道 LP 白化 (4.6节)           |  -1.05 ± 0.02 |  23.77    | 0.2397, 0.0847, 0.0980, 0.1219
+全秩维纳 (4.2.2节)              |  11.06 ± 0.06 |  35.88    | 0.9996, 1.0002, 0.9958, 0.9974
+对角加载维纳                     |  10.48 ± 0.07 |  35.30    | 0.9988, 0.9994, 0.9973, 0.9969
+四级 MWF (算法4.3)             |  10.83 ± 0.06 |  35.64    | 0.9995, 1.0001, 0.9958, 0.9972
+
+=== 参考通道 M=8 协方差 R_u 特征谱对比（理论前级 AR(3) vs 500帧实际过LPF样本） ===
+理论前级 AR(3)+35dB: kappa = 2.4818e+04 | 特征值 = [7.8621 0.13643 0.002287 0.00039184 0.00032578 0.00031859 0.00031718 0.00031679]
+  累积能量(%)      : [98.246 99.951 99.979 99.984 99.988 99.992 99.996 100]
+实际过LPF样本(均值): 逐帧均值kappa = 5.7681e+05 (中位 5.7517e+05), 平均矩阵kappa = 5.7130e+05
+  归一化均值特征值 : [7.8588 0.13787 0.0022923 0.00038007 0.00031299 0.00024482 0.0001047 1.3695e-05]
+  原始均值特征值   : [2316.7 40.598 0.67482 0.11187 0.092125 0.07206 0.030815 0.0040305]
+  累积能量(%)      : [98.237 99.958 99.987 99.992 99.995 99.999 100 100]
+
+=== 第3章全谱系 v3 500 帧完全同帧对照 (N=64, 双频180/191 Hz, 间隔11 Hz) ===
+方法                                     | 6dB成功 | 15dB成功 [95%CI]     | <2Hz    | 15dB中位 | 原生幅误 | 补LS幅误
+------------------------------------------------------------------------------------------------------------------------------
+矩形窗周期图 (3.1.2节)                        |  22.8%  |  27.8% [24.1,31.9] |   6/500 | 101.39Hz |  31.90%  |  31.90%
+海明窗周期图 (3.1.2节)                        |   2.4%  |   4.2% [ 2.8, 6.3] |   0/500 |  78.56Hz |  33.16%  |  33.16%
+Welch 平均周期图 (3.1.4节)                   |   0.0%  |   0.0% [ 0.0, 0.8] |   0/500 | 139.47Hz |  42.80%  |  42.80%
+AR(16) 参数谱 (算法3.2-3.3)                 |   0.2%  |   1.2% [ 0.6, 2.6] |   0/500 | 139.47Hz |  41.40%  |  41.40%
+MVDR 功率谱 (算法3.6, M=24, FB)             |   0.2%  |   2.0% [ 1.1, 3.6] |   5/500 |  99.43Hz |  36.22%  |  36.77%
+MVDR 幅度谱 (Capon, M=24, FB)             |  26.6%  |  41.6% [37.4,46.0] |  72/500 |  51.58Hz |  29.62%  |  29.86%
+APES 幅相联合 (算法3.7, M=24, noFB)          |  15.0%  |  20.0% [16.7,23.7] |   0/500 | 134.96Hz |  48.13%  |  39.87%
+APES 幅相联合 (修正FB-APES, M=24, FB)        |  35.4%  |  47.8% [43.5,52.2] |   1/500 |  21.36Hz |  34.99%  |  48.61%
+Root-MUSIC (算法3.9, M=32, FB)           |  44.4%  |  86.0% [82.7,88.8] | 227/500 |   2.17Hz |  10.08%  |  10.08%
+ESPRIT (算法3.11, M=16, noFB)            |   0.0%  |   0.2% [ 0.0, 1.1] |   1/500 | 203.87Hz |  72.50%  |  72.50%
+ESPRIT (算法3.11投影子空间, M=32, FB)         |  36.0%  |  78.4% [74.6,81.8] | 213/500 |   2.31Hz |  10.80%  |  10.80%
+TLS-ESPRIT (前后向平滑, M=32, FB)           |  34.4%  |  78.6% [74.8,82.0] | 211/500 |   2.34Hz |  10.96%  |  10.96%
+OMP + 连续频率联合拟合                         |  77.0%  |  96.2% [94.1,97.6] | 360/500 |   1.34Hz |   7.70%  |   7.70%
+
+[诊断] FB-APES n_clamped 总计: 6dB=0, 15dB=0; noFB-APES n_clamped 总计: 6dB=0, 15dB=0
+[诊断] ESPRIT 算法3.11 (M=16, noFB) 奇异回退次数: 6dB=0/500, 15dB=0/500
+[诊断] TLS-ESPRIT (M=16, noFB): 6dB=2.0% (10/500), 15dB=9.2% (46/500), 15dB<2Hz=5/500, 中位误差=40.16 Hz, 补LS幅误=33.06%
+
+=== 升级补充对照 N=128 (15 dB, 500 帧, 8方法全口径统计) ===
+方法                         | <5.5Hz [95%CI]       | <2Hz [95%CI]         | Med/P90(Hz) | Bias180/191(已分辨均值) | Gap中位/均值 | 原生/补LS幅误
+--------------------------------------------------------------------------------------------------------------------------------------------------
+AR(24)                     |  20.8% [17.5,24.6]  |  13.8% [11.1,17.1]  | 82.95 / 140.21 | +0.30 / -1.41 Hz       |  9.77 /  9.29 | 29.25% / 29.25%
+MVDR 功率谱 (M=32, FB)        |   4.8% [ 3.2, 7.0]  |   0.8% [ 0.3, 2.0]  | 96.38 / 140.21 | +1.64 / -2.61 Hz       |  6.96 /  6.74 | 29.44% / 29.74%
+MVDR 幅度谱 (M=32, FB)        |  99.8% [98.9,100.0]  |  96.2% [94.1,97.6]  | 1.06 /  1.55 | +0.73 / -1.02 Hz       |  9.28 /  9.25 |  4.09% /  4.60%
+前向 APES (M=32, noFB)       |  70.8% [66.7,74.6]  |   0.4% [ 0.1, 1.4]  | 3.74 / 139.84 | +2.82 / -3.38 Hz       |  4.76 /  4.80 | 16.40% / 25.57%
+前后向 APES (M=32, FB)        |  95.6% [93.4,97.1]  |  13.6% [10.9,16.9]  | 2.52 /  3.74 | +2.19 / -2.56 Hz       |  6.35 /  6.25 |  8.70% / 14.64%
+投影 ESPRIT (M=32, FB)       |  99.8% [98.9,100.0]  |  94.0% [91.6,95.8]  | 0.82 /  1.70 | -0.60 / -0.71 Hz       | 10.92 / 10.89 |  4.13% /  4.13%
+Root-MUSIC (M=32, FB)      | 100.0% [99.2,100.0]  |  96.8% [94.9,98.0]  | 0.66 /  1.43 | -0.14 / -0.29 Hz       | 10.89 / 10.84 |  3.86% /  3.86%
+OMP + 联合拟合                 | 100.0% [99.2,100.0]  | 100.0% [99.2,100.0]  | 0.22 /  0.44 | -0.00 / -0.01 Hz       | 11.00 / 11.00 |  3.69% /  3.69%
+[诊断] N=128 FB-APES n_clamped 总计 = 0
+=== 第3章 3.6.5节 AIC / MDL 信源数自动估计统计 v3 (真值 K=4, M=16 & M=32, 500帧) ===
+    M_dim    SNR_dB    N_samples       Condition        AIC_Exact_Pct    AIC_Under_Pct    AIC_Over_Pct    MDL_Exact_Pct    MDL_Under_Pct    MDL_Over_Pct
+    _____    ______    _________    ________________    _____________    _____________    ____________    _____________    _____________    ____________
+
+     16         6          64       {'MWF对消输出'  }           0                0              100             0.2              1.2             98.6    
+     16         6          64       {'理想白噪声对照'}        19.6               72              8.4               3               97                0    
+     16         6         128       {'MWF对消输出'  }           0                0              100               0                0              100    
+     16         6         128       {'理想白噪声对照'}        29.8             51.4             18.8             1.6             98.4                0    
+     16        15          64       {'MWF对消输出'  }           0                0              100               0                0              100    
+     16        15          64       {'理想白噪声对照'}        71.6              1.4               27            88.8              8.6              2.6    
+     16        15         128       {'MWF对消输出'  }           0                0              100               0                0              100    
+     16        15         128       {'理想白噪声对照'}        65.2                0             34.8            98.6                0              1.4    
+     32         6          64       {'MWF对消输出'  }         1.8              0.4             97.8              40             48.4             11.6    
+     32         6          64       {'理想白噪声对照'}        53.8               28             18.2            43.4             55.8              0.8    
+     32         6         128       {'MWF对消输出'  }           0                0              100             0.4                0             99.6    
+     32         6         128       {'理想白噪声对照'}        59.2                0             40.8            98.8                0              1.2    
+     32        15          64       {'MWF对消输出'  }           0                0              100            43.2              3.8               53    
+     32        15          64       {'理想白噪声对照'}          75                0               25              96              0.6              3.4    
+     32        15         128       {'MWF对消输出'  }           0                0              100               0                0              100    
+     32        15         128       {'理想白噪声对照'}        58.8                0             41.2            98.8                0              1.2    
+
+
+=== ESPRIT 控制变量全因子诊断总表 (v3, 500 帧完全同帧, K=4) ===
+    Dataset    SNR_dB    N_samples             Algorithm                 AlgoCode        M_dim    FB_Avg     OK_Count    OK_Pct     OK_CI_Lo     OK_CI_Hi    Tight2Hz_Count    Tight2Hz_Pct    Tight2Hz_CI_Lo    Tight2Hz_CI_Hi    MedErr_Hz    P90Err_Hz    Fallback_Count
+    _______    ______    _________    ____________________________    _______________    _____    _______    ________    ______    __________    ________    ______________    ____________    ______________    ______________    _________    _________    ______________
+
+    {'MWF'}       6          64       {'原始全维 ESPRIT (算法3.11)'}    {'Alg311_Full'}     16      {'off'}        0           0     4.3368e-17    0.76243            0                 0          4.3368e-17         0.76243          205.92      400.67            0       
+    {'MWF'}       6          64       {'原始全维 ESPRIT (算法3.11)'}    {'Alg311_Full'}     16      {'on' }        0           0     4.3368e-17    0.76243            0                 0          4.3368e-17         0.76243           210.3       404.5            0       
+    {'MWF'}       6          64       {'原始全维 ESPRIT (算法3.11)'}    {'Alg311_Full'}     32      {'off'}        2         0.4        0.10976     1.4466            1               0.2            0.035314          1.1241          209.33      378.57            0       
+    {'MWF'}       6          64       {'原始全维 ESPRIT (算法3.11)'}    {'Alg311_Full'}     32      {'on' }        1         0.2       0.035314     1.1241            0                 0          4.3368e-17         0.76243          260.61      386.91            0       
+    {'MWF'}       6          64       {'信号子空间投影 ESPRIT'     }    {'Alg311_Proj'}     16      {'off'}       12         2.4         1.3781     4.1477            2               0.4             0.10976          1.4466          101.42      140.56            0       
+    {'MWF'}       6          64       {'信号子空间投影 ESPRIT'     }    {'Alg311_Proj'}     16      {'on' }       16         3.2         1.9792     5.1345            2               0.4             0.10976          1.4466            94.1      140.56            0       
+    {'MWF'}       6          64       {'信号子空间投影 ESPRIT'     }    {'Alg311_Proj'}     32      {'off'}       45           9         6.7943     11.831            7               1.4             0.67978          2.8613          71.923      140.51            0       
+    {'MWF'}       6          64       {'信号子空间投影 ESPRIT'     }    {'Alg311_Proj'}     32      {'on' }      180          36         31.914     40.299           57              11.4              8.9037          14.485          9.1739      139.69            0       
+    {'MWF'}       6          64       {'TLS-ESPRIT'              }    {'TLS_ESPRIT' }     16      {'off'}       10           2         1.0899      3.642            1               0.2            0.035314          1.1241          102.37      140.48            0       
+    {'MWF'}       6          64       {'TLS-ESPRIT'              }    {'TLS_ESPRIT' }     16      {'on' }       14         2.8         1.6751     4.6446            0                 0          4.3368e-17         0.76243          94.125      140.48            0       
+    {'MWF'}       6          64       {'TLS-ESPRIT'              }    {'TLS_ESPRIT' }     32      {'off'}       50          10         7.6678     12.942            8               1.6             0.81293          3.1251          71.696       140.5            0       
+    {'MWF'}       6          64       {'TLS-ESPRIT'              }    {'TLS_ESPRIT' }     32      {'on' }      172        34.4         30.369     38.669           55                11              8.5491          14.046          9.5285      139.76            0       
+    {'MWF'}      15          64       {'原始全维 ESPRIT (算法3.11)'}    {'Alg311_Full'}     16      {'off'}        1         0.2       0.035314     1.1241            1               0.2            0.035314          1.1241          203.87      401.21            0       
+    {'MWF'}      15          64       {'原始全维 ESPRIT (算法3.11)'}    {'Alg311_Full'}     16      {'on' }        0           0     4.3368e-17    0.76243            0                 0          4.3368e-17         0.76243          211.46      405.05            0       
+    {'MWF'}      15          64       {'原始全维 ESPRIT (算法3.11)'}    {'Alg311_Full'}     32      {'off'}        4         0.8        0.31153     2.0387            0                 0          4.3368e-17         0.76243          189.47      372.34            0       
+    {'MWF'}      15          64       {'原始全维 ESPRIT (算法3.11)'}    {'Alg311_Full'}     32      {'on' }        5           1        0.42788     2.3193            3               0.6             0.20426           1.749          258.29      386.19            0       
+    {'MWF'}      15          64       {'信号子空间投影 ESPRIT'     }    {'Alg311_Proj'}     16      {'off'}       47         9.4         7.1426     12.276            6               1.2              0.5511           2.593          38.923      138.38            0       
+    {'MWF'}      15          64       {'信号子空间投影 ESPRIT'     }    {'Alg311_Proj'}     16      {'on' }       77        15.4         12.501     18.827            8               1.6             0.81293          3.1251          23.475      111.47            0       
+    {'MWF'}      15          64       {'信号子空间投影 ESPRIT'     }    {'Alg311_Proj'}     32      {'off'}      209        41.8         37.555      46.17           56              11.2              8.7263          14.265          7.3177      94.034            0       
+    {'MWF'}      15          64       {'信号子空间投影 ESPRIT'     }    {'Alg311_Proj'}     32      {'on' }      392        78.4         74.584     81.783          213              42.6              38.338          46.975          2.3105      17.964            0       
+    {'MWF'}      15          64       {'TLS-ESPRIT'              }    {'TLS_ESPRIT' }     16      {'off'}       46         9.2         6.9683     12.054            5                 1             0.42788          2.3193          40.162       136.4            0       
+    {'MWF'}      15          64       {'TLS-ESPRIT'              }    {'TLS_ESPRIT' }     16      {'on' }       64        12.8         10.153     16.015           10                 2              1.0899           3.642          25.749      113.94            0       
+    {'MWF'}      15          64       {'TLS-ESPRIT'              }    {'TLS_ESPRIT' }     32      {'off'}      215          43          38.73     47.377           62              12.4              9.7946          15.579          7.3471      94.086            0       
+    {'MWF'}      15          64       {'TLS-ESPRIT'              }    {'TLS_ESPRIT' }     32      {'on' }      393        78.6         74.794      81.97          211              42.2              37.947          46.572          2.3373      17.671            0       
+    {'MWF'}      15         128       {'原始全维 ESPRIT (算法3.11)'}    {'Alg311_Full'}     32      {'off'}       11         2.2         1.2328     3.8961            9               1.8             0.94982          3.3852          196.98      366.79            0       
+    {'MWF'}      15         128       {'原始全维 ESPRIT (算法3.11)'}    {'Alg311_Full'}     32      {'on' }        2         0.4        0.10976     1.4466            2               0.4             0.10976          1.4466           255.2      389.44            0       
+    {'MWF'}      15         128       {'信号子空间投影 ESPRIT'     }    {'Alg311_Proj'}     32      {'on' }      499        99.8         98.876     99.965          470                94              91.564          95.765         0.81758      1.7012            0       
+    {'MWF'}      15         128       {'TLS-ESPRIT'              }    {'TLS_ESPRIT' }     32      {'on' }      499        99.8         98.876     99.965          461              92.2              89.515          94.242         0.86806      1.7952            0       
+    {'WGN'}      15          64       {'原始全维 ESPRIT (算法3.11)'}    {'Alg311_Full'}     16      {'off'}       12         2.4         1.3781     4.1477            1               0.2            0.035314          1.1241          203.39       355.6            0       
+    {'WGN'}      15          64       {'原始全维 ESPRIT (算法3.11)'}    {'Alg311_Full'}     16      {'on' }       27         5.4         3.7374     7.7427           12               2.4              1.3781          4.1477          224.94      370.67            0       
+    {'WGN'}      15          64       {'原始全维 ESPRIT (算法3.11)'}    {'Alg311_Full'}     32      {'off'}        8         1.6        0.81293     3.1251            5                 1             0.42788          2.3193          213.97      355.02            0       
+    {'WGN'}      15          64       {'原始全维 ESPRIT (算法3.11)'}    {'Alg311_Full'}     32      {'on' }       20           4         2.6041     6.0974           17               3.4              2.1335          5.3771          240.76      383.92            0       
+    {'WGN'}      15          64       {'信号子空间投影 ESPRIT'     }    {'Alg311_Proj'}     16      {'off'}      366        73.2         69.152     76.895          117              23.4                19.9          27.305          3.6067      10.293            0       
+    {'WGN'}      15          64       {'信号子空间投影 ESPRIT'     }    {'Alg311_Proj'}     16      {'on' }      432        86.4         83.116     89.128          200                40              35.798          44.355          2.3623      6.2753            0       
+    {'WGN'}      15          64       {'信号子空间投影 ESPRIT'     }    {'Alg311_Proj'}     32      {'off'}      489        97.8         96.104     98.767          273              54.6              50.217          58.912          1.8476      3.9485            0       
+    {'WGN'}      15          64       {'信号子空间投影 ESPRIT'     }    {'Alg311_Proj'}     32      {'on' }      496        99.2         97.961     99.688          443              88.6              85.515          91.096         0.82364       2.183            0       
+    {'WGN'}      15          64       {'TLS-ESPRIT'              }    {'TLS_ESPRIT' }     16      {'off'}      362        72.4         68.322     76.136          124              24.8              21.216          28.768          3.5093      12.149            0       
+    {'WGN'}      15          64       {'TLS-ESPRIT'              }    {'TLS_ESPRIT' }     16      {'on' }      411        82.2         78.605     85.304          202              40.4              36.188          44.758          2.5041       7.426            0       
+    {'WGN'}      15          64       {'TLS-ESPRIT'              }    {'TLS_ESPRIT' }     32      {'off'}      491        98.2         96.615      99.05          286              57.2              52.824          61.466          1.8033       3.816            0       
+    {'WGN'}      15          64       {'TLS-ESPRIT'              }    {'TLS_ESPRIT' }     32      {'on' }      496        99.2         97.961     99.688          447              89.4              86.395          91.804         0.83967      2.0437            0       
+
+
+=== 严格配对控制变量增量对比 (500 帧同帧配对, <5.5 Hz 门限) ===
+    SNR_dB        Factor               Condition            RateA_Pct    RateB_Pct    Delta_Pct    Gain_n01    Loss_n10     McNemar_p 
+    ______    ______________    ________________________    _________    _________    _________    ________    ________    ___________
+
+       6      {'M:16->32'  }    {'Alg311_Full (FB=off)'}         0          0.4          0.4           2           0               0.5
+       6      {'M:16->32'  }    {'Alg311_Full (FB=on)' }         0          0.2          0.2           1           0                 1
+       6      {'M:16->32'  }    {'Alg311_Proj (FB=off)'}       2.4            9          6.6          42           9        3.3888e-06
+       6      {'M:16->32'  }    {'Alg311_Proj (FB=on)' }       3.2           36         32.8         168           4        1.2046e-44
+       6      {'M:16->32'  }    {'TLS_ESPRIT (FB=off)' }         2           10            8          45           5        4.2099e-09
+       6      {'M:16->32'  }    {'TLS_ESPRIT (FB=on)'  }       2.8         34.4         31.6         165           7        2.7228e-40
+       6      {'FB:off->on'}    {'Alg311_Full (M=16)'  }         0            0            0           0           0                 1
+       6      {'FB:off->on'}    {'Alg311_Full (M=32)'  }       0.4          0.2         -0.2           1           2                 1
+       6      {'FB:off->on'}    {'Alg311_Proj (M=16)'  }       2.4          3.2          0.8           9           5           0.42395
+       6      {'FB:off->on'}    {'Alg311_Proj (M=32)'  }         9           36           27         138           3        3.3529e-37
+       6      {'FB:off->on'}    {'TLS_ESPRIT (M=16)'   }         2          2.8          0.8           7           3           0.34375
+       6      {'FB:off->on'}    {'TLS_ESPRIT (M=32)'   }        10         34.4         24.4         128           6        6.9107e-31
+       6      {'Full->Proj'}    {'M=16, FB=off'        }         0          2.4          2.4          12           0        0.00048828
+       6      {'Full->Proj'}    {'M=16, FB=on'         }         0          3.2          3.2          16           0        3.0518e-05
+       6      {'Full->Proj'}    {'M=32, FB=off'        }       0.4            9          8.6          45           2        1.6044e-11
+       6      {'Full->Proj'}    {'M=32, FB=on'         }       0.2           36         35.8         180           1        1.1876e-52
+       6      {'Proj->TLS' }    {'M=16, FB=off'        }       2.4            2         -0.4           4           6           0.75391
+       6      {'Proj->TLS' }    {'M=16, FB=on'         }       3.2          2.8         -0.4           5           7           0.77441
+       6      {'Proj->TLS' }    {'M=32, FB=off'        }         9           10            1           9           4           0.26685
+       6      {'Proj->TLS' }    {'M=32, FB=on'         }        36         34.4         -1.6           8          16           0.15159
+      15      {'M:16->32'  }    {'Alg311_Full (FB=off)'}       0.2          0.8          0.6           4           1             0.375
+      15      {'M:16->32'  }    {'Alg311_Full (FB=on)' }         0            1            1           5           0            0.0625
+      15      {'M:16->32'  }    {'Alg311_Proj (FB=off)'}       9.4         41.8         32.4         171           9        6.1412e-40
+      15      {'M:16->32'  }    {'Alg311_Proj (FB=on)' }      15.4         78.4           63         321           6        1.2086e-86
+      15      {'M:16->32'  }    {'TLS_ESPRIT (FB=off)' }       9.2           43         33.8         175           6        3.0335e-44
+      15      {'M:16->32'  }    {'TLS_ESPRIT (FB=on)'  }      12.8         78.6         65.8         333           4        3.8167e-93
+      15      {'FB:off->on'}    {'Alg311_Full (M=16)'  }       0.2            0         -0.2           0           1                 1
+      15      {'FB:off->on'}    {'Alg311_Full (M=32)'  }       0.8            1          0.2           4           3                 1
+      15      {'FB:off->on'}    {'Alg311_Proj (M=16)'  }       9.4         15.4            6          36           6        2.8289e-06
+      15      {'FB:off->on'}    {'Alg311_Proj (M=32)'  }      41.8         78.4         36.6         196          13        4.1442e-43
+      15      {'FB:off->on'}    {'TLS_ESPRIT (M=16)'   }       9.2         12.8          3.6          22           4        0.00053352
+      15      {'FB:off->on'}    {'TLS_ESPRIT (M=32)'   }        43         78.6         35.6         189          11        5.1212e-43
+      15      {'Full->Proj'}    {'M=16, FB=off'        }       0.2          9.4          9.2          47           1        3.4817e-13
+      15      {'Full->Proj'}    {'M=16, FB=on'         }         0         15.4         15.4          77           0        1.3235e-23
+      15      {'Full->Proj'}    {'M=32, FB=off'        }       0.8         41.8           41         206           1        2.0225e-60
+      15      {'Full->Proj'}    {'M=32, FB=on'         }         1         78.4         77.4         387           0       6.3449e-117
+      15      {'Proj->TLS' }    {'M=16, FB=off'        }       9.4          9.2         -0.2           9          10                 1
+      15      {'Proj->TLS' }    {'M=16, FB=on'         }      15.4         12.8         -2.6           7          20          0.019157
+      15      {'Proj->TLS' }    {'M=32, FB=off'        }      41.8           43          1.2          10           4           0.17957
+      15      {'Proj->TLS' }    {'M=32, FB=on'         }      78.4         78.6          0.2           5           4                 1
+
+
+=== 色噪声子空间特征值比 (M=16, FB) 与解析理论基准 ===
+MWF  N=64   6 dB | eig(5)/eig(16): med= 302.19, mean= 325.91 [p10=178.01, p90= 496.58] | eig(1)/eig(16): med= 4625.76, mean= 4957.34 [p10=2822.02, p90=  7409.31]
+MWF  N=64  15 dB | eig(5)/eig(16): med= 602.94, mean= 664.24 [p10=344.55, p90=1062.58] | eig(1)/eig(16): med=27295.81, mean=29069.79 [p10=17125.36, p90= 43432.85]
+MWF  N=128  6 dB | eig(5)/eig(16): med= 247.77, mean= 255.82 [p10=178.66, p90= 340.52] | eig(1)/eig(16): med= 3782.21, mean= 3951.06 [p10=2784.88, p90=  5332.98]
+MWF  N=128 15 dB | eig(5)/eig(16): med= 527.92, mean= 567.47 [p10=356.48, p90= 822.05] | eig(1)/eig(16): med=22776.54, mean=23376.99 [p10=16930.15, p90= 30846.95]
+WGN  N=64  15 dB | eig(5)/eig(16): med=   5.71, mean=   6.18 [p10=  3.88, p90=   9.06] | eig(1)/eig(16): med=  747.77, mean=  818.61 [p10= 503.79, p90=  1237.87]
+解析 400 Hz LPF 4倍抽取纯白噪声 M=16 特征值比 eig(1)/eig(16) = 149.1292 (max=2.503857e-01, min=1.678985e-03)
+解析前级 AR(3) + 35 dB 参考噪声 M=8 条件数 kappa(R_u) = 2.481802e+04
+  AR(3) 理论特征值  : [7.86214 0.136431 0.00228696 0.000391839 0.000325784 0.000318589 0.000317175 0.000316792]
+  AR(3) 累积能量(%) : [98.2457 99.9506 99.9791 99.984 99.9881 99.9921 99.996 100]
+开始以极简顶刊原生 MATLAB 规范绘制 v3 版 Fig1 ~ Fig8 ...
+  输入数据: C:\Users\whp\AppData\Local\Temp\msp_audit_3li_s26j\matlab_in
+  仿真结果: C:\Users\whp\AppData\Local\Temp\msp_audit_3li_s26j\data
+  成图输出: C:\Users\whp\AppData\Local\Temp\msp_audit_3li_s26j\figures
+  [OK] 导出极简顶刊 Fig1.png (600 DPI RGB) & Fig1.pdf
+  [OK] 导出极简顶刊 Fig2.png (600 DPI RGB) & Fig2.pdf
+  [OK] 导出极简顶刊 Fig3.png (600 DPI RGB) & Fig3.pdf
+  [OK] 导出极简顶刊 Fig4.png (600 DPI RGB) & Fig4.pdf
+  [OK] 导出极简顶刊 Fig5.png (600 DPI RGB) & Fig5.pdf
+  [OK] 导出极简顶刊 Fig6.png (600 DPI RGB) & Fig6.pdf
+  [OK] 导出极简顶刊 Fig7.png (600 DPI RGB) & Fig7.pdf
+  [OK] 导出极简顶刊 Fig8.png (600 DPI RGB) & Fig8.pdf
+全部 8 幅极简顶刊原生 MATLAB 仿真图 (v3) 已导出至:
+  C:\Users\whp\AppData\Local\Temp\msp_audit_3li_s26j\figures
+
+=== COMPARE PYTHON (full-all) : C:\Users\whp\AppData\Local\Temp\msp_audit_3li_s26j\data vs D:\study\现代信号处理\study\data ===
+  [NPZ Python] Checked 32 arrays across 9 files (maxdiff=7.830e-06)
+  [CSV Python] Checked 14/14 OK (byte-identical: 5/14, maxdiff=5.294e-08)
+  [MAT Bridge] short_window.mat: 3 keys OK (maxdiff=1.774e-11)
+  [MAT Bridge] course_eval_samples.mat: 4 keys OK (maxdiff=3.945e-12)
+  [MAT Bridge] plot_data_bundle.mat: 13 keys OK (maxdiff=7.830e-06) | ddc_rel_err=0.000652792 (archived swarm_work ref was NaN)
+
+=== COMPARE MATLAB v3 : C:\Users\whp\AppData\Local\Temp\msp_audit_3li_s26j\data vs D:\study\现代信号处理\study\revision_v3_1\正式提交\MATLAB_仿真程序\results ===
+  [CSV MATLAB] ch4_course_compare_v3.csv: 8 rows x 9 cols OK (ints=0, floats=64, strs=8, maxdiff=0.000e+00)
+  [CSV MATLAB] ch3_course_compare_v3.csv: 13 rows x 10 cols OK (ints=22, floats=95, strs=13, maxdiff=6.600e-11)
+  [CSV MATLAB] ch3_n128_compare_v3.csv: 8 rows x 21 cols OK (ints=23, floats=137, strs=8, maxdiff=6.935e-12)
+  [CSV MATLAB] ch3_aic_mdl_order_v3.csv: 16 rows x 10 cols OK (ints=101, floats=43, strs=16, maxdiff=0.000e+00)
+  [CSV MATLAB] esprit_diagnostics_v3.csv: 40 rows x 18 cols OK (ints=262, floats=298, strs=160, maxdiff=2.361e-09)
+  [MAT MATLAB] ch4_course_compare_v3.mat: 27 numeric arrays OK (maxdiff=0.000e+00)
+  [MAT MATLAB] ch3_course_compare_v3.mat: 102 numeric arrays OK (maxdiff=5.916e-07)
+  [MAT MATLAB] ch3_aic_mdl_order_v3.mat: 101 numeric arrays OK (maxdiff=5.632e-10)
+  [MAT MATLAB] esprit_diagnostics_v3.mat: 76 numeric arrays OK (maxdiff=7.780e-08)
+  [MAT MATLAB] verify_short_window_v3.mat: 3 numeric arrays OK (maxdiff=2.842e-12)
+  [FIGS MATLAB] Verified 8 PNGs (600 DPI, opaque RGB) + 8 PDFs (non-empty) in C:\Users\whp\AppData\Local\Temp\msp_audit_3li_s26j\figures
+
+=== ALL REQUESTED COMPARISONS PASSED ===
+
+============================================================================
+End (UTC)   : 2026-12-28T03:27:18.119023+00:00
+Elapsed (s) : 208.56
+Exit Code   : 0
+Log File    : C:\Users\whp\AppData\Local\Temp\msp_audit_3li_s26j\reproduce_v3_1.log
+============================================================================
